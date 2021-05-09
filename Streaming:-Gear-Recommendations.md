@@ -80,5 +80,6 @@ If you must have a mechanical keyboard (i totally understand), you might look in
 [Keychron](https://keychron.com) offers keyboards with switch options- including Gateron yellows.
 
 ## Video
+((COMING SOON, still researching))
 ### Techniques
 ### Gear
