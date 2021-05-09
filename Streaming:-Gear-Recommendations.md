@@ -40,7 +40,8 @@ If you're relatively consistent in speaking volume, have a treated room, or are 
 
 ##### Recommendations
 For USB microphones there's really only 1 viable option
-- $159.99   | Elgato Wave:3
+- $159.99   | [Elgato Wave:3](https://amzn.to/3o1AVFr)
+
 most "good" USB microphones sound pretty much the same, the benefit that the Wave has over most others is the tremendous software Eglato provides.
 The upside of USB microphones is the Plug-n-Play-ability they have, no need for external gear like an audio interface.
 The downsides, however:
@@ -50,17 +51,20 @@ The downsides, however:
 - (often) Rely on desk stands
 
 XLR Microphones:
-- $39.00    | Shure PGA 48
+- $39.00    | [https://amzn.to/3uBOTAk](Shure PGA 48)
     A wonderful cheap, dynamic microphone designed for vocals, the audio you can get out of the simplicity of this is surprising. With some digital EQ and compression, you'll get your stream sounding like a proper radio podcast.
-- $99.00    | Shure SM58-LC
+- $99.00    | [Shure SM58](https://amzn.to/3uDowKs)
     A more premium dynamic microphone for vocals and other vocal performances, an upgrade on the PGA48 for sure.
-- $199.00   | Rode NT1-A
+- $199.00   | [Rode NT1-A](https://amzn.to/3tuv78B)
     A proper studio-grade condenser microphone, technically meant for intimate vocals or instruments, but very good for streamers with softer voices or streamers who are just looking for a brighter sound on their voice.
     best in an acoustically treated room.
-- $500.00   | Shure SM7B
+- $500.00   | [Shure SM7B](https://amzn.to/3o0RTDW)
     THE go-to podcast/stream mic, a really high quality dynamic cardioid microphone, you will definitely love this mic if you have a deep or "creamy" voice.
 
 All of these mics will sound well with most voices, just look up some reference videos on YouTube for the sound you wish to achieve.
+
+- $119.00   | [Rode PSA1](https://amzn.to/3tBDDCO)
+    Microphone arm - been using two of these for ages, good quality.
 
 #### Interface
 Don't get focusrite if you're on windows. That's pretty much it, honestly. 
@@ -72,6 +76,7 @@ ASIO4All is very powerful software, but firmware built specifically for your har
 #### Keyboard
 Please, please, please don't get clicky switches, they are so ridiculously loud. 
 Most viewers won't appreciate the extra click noises.
-
+If you must have a mechanical keyboard (i totally understand), you might look into Gateron yellow switches, very good value, and relatively quiet.
+[Keychron](https://keychron.com) offers keyboards with switch options- including Gateron yellows.
 
 ## Video
