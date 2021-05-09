@@ -51,7 +51,7 @@ The downsides, however:
 - (often) Rely on desk stands
 
 XLR Microphones:
-- $39.00    | [https://amzn.to/3uBOTAk](Shure PGA 48)
+- $39.00    | [Shure PGA 48](https://amzn.to/3uBOTAk)
     A wonderful cheap, dynamic microphone designed for vocals, the audio you can get out of the simplicity of this is surprising. With some digital EQ and compression, you'll get your stream sounding like a proper radio podcast.
 - $99.00    | [Shure SM58](https://amzn.to/3uDowKs)
     A more premium dynamic microphone for vocals and other vocal performances, an upgrade on the PGA48 for sure.
