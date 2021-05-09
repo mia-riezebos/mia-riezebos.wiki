@@ -8,36 +8,36 @@ I will split this post up in Audio & Video, and will split them up in techniques
   - [Techniques](Techniques-1)
   - [Gear](Gear-1)
 
-## Audio
+# Audio
 Audio is arguably the most important part of your videos or streams, your video can be laggy and pixelated, but good audio will retain the viewers cause the interaction is mostly verbal.
 For YouTube videos, the same applies, bad audio is much more likely to scare your audience away than bad video.
 
-### Techniques
+## Techniques
 
-#### Controlling Distance
+### Controlling Distance
 The simplest, most efficient way to improve your audio quality, is to put your pickup (your microphone) closer to the sound source (your voice/your instrument). 
 By doing this, you are essentially changing the dynamic between your voice and background audio- the ratio between your voice and background noises will have a higher contrast, and therefore sound better.
 
-#### Controlling noise
+### Controlling noise
 If you're struggling with blocking out keyboard or mouse noise, it might be worth investing a quieter keyboard & mouse. If you're into mechanical keyboards you can look into tactile or linear switches, or even lube your existing keyboard to eliminate the clicking on your stream.
 You can also try finding out the pickup pattern of your microphone, most microphones have a "cardioid" pickup pattern, meaning they pick up the audio from one side of the microphone much better than the other side, orient the diaphragm in a manner that the noise is picked up the least.
 
-#### Controlling resonance
+### Controlling resonance
 Banging your fingers on your keyboard will send waves through the keyboard, through the desk, into your microphone. If your audio is suffering from a lot of droning or resonance, consider getting a microphone boom arm, with a shockmount. this essentially eliminates resonance and other vibrations in the desk.
 
-### Gear
+## Gear
 
-#### Microphone
+### Microphone
 It's important to find a microphone that suits you best, no one microphone is the "end-all-be-all absolute best" microphone. 
 Since every voice is different, and every mic treats every voice differently, it's important to experiment or research the type of sound you wish to achieve.
 Important in this case is to be conscious about preference bias, research what you have, not what you want. 
 If you end up buying something that suits a voice you like, but not the voice you have, you will regret your purchase and might not understand wy.
 
-##### Dynamic vs Condenser
+#### Dynamic vs Condenser
 If you're loud or have a loud environment, you might benefit from picking a microphone with a greater dynamic range- a dynamic microphone.
 If you're relatively consistent in speaking volume, have a treated room, or are recording instruments, the brighter sound of a condenser mic might work better for you.
 
-##### Recommendations
+#### Recommendations
 For USB microphones there's really only 1 viable option
 - $159.99   | [Elgato Wave:3](https://amzn.to/3o1AVFr)
 
@@ -65,20 +65,20 @@ All of these mics will sound well with most voices, just look up some reference 
 - $119.00   | [Rode PSA1](https://amzn.to/3tBDDCO)
     Microphone arm - been using two of these for ages, good quality.
 
-#### Interface
+### Interface
 Don't get focusrite if you're on windows. That's pretty much it, honestly. 
 The GoXLR is pretty good, but you can get away with a behringer UMC22 or other budget brands. 
 A more premium Steinberg interface works too, but I'd say is a bit overkill.
 for the best experience, you might want to find an interface with their own (ASIO) drivers. 
 ASIO4All is very powerful software, but firmware built specifically for your hardware, is usually better.
 
-#### Keyboard
+### Keyboard
 Please, please, please don't get clicky switches, they are so ridiculously loud. 
 Most viewers won't appreciate the extra click noises.
 If you must have a mechanical keyboard (i totally understand), you might look into Gateron yellow switches, very good value, and relatively quiet.
 [Keychron](https://keychron.com) offers keyboards with switch options- including Gateron yellows.
 
-## Video
+# Video
 ((COMING SOON, still researching))
-### Techniques
-### Gear
+## Techniques
+## Gear
