@@ -3,11 +3,11 @@ Whether you're just starting out streaming or have been streaming for a while no
 
 I will split this post up in Audio & Video, and will split them up in techniques and gear each:
 - [Audio](#Audio)
-  - Techniques
-  - Gear
-- Video
-  - Techniques
-  - Gear
+  - [Techniques](#Techniques)
+  - [Gear](#Gear)
+- [Video](Video)
+  - [Techniques](Techniques-1)
+  - [Gear](Gear-1)
 
 ## Audio
 Audio is arguably the most important part of your videos or streams, your video can be laggy and pixelated, but good audio will retain the viewers cause the interaction is mostly verbal.
