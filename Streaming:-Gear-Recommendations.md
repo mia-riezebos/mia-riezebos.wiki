@@ -31,7 +31,7 @@ Banging your fingers on your keyboard will send waves through the keyboard, thro
 It's important to find a microphone that suits you best, no one microphone is the "end-all-be-all absolute best" microphone. 
 Since every voice is different, and every mic treats every voice differently, it's important to experiment or research the type of sound you wish to achieve.
 Important in this case is to be conscious about preference bias, research what you have, not what you want. 
-If you end up buying something that suits a voice you like, but not the voice you have, you will regret your purchase and might not understand wy.
+If you end up buying something that suits a voice you like, but not the voice you have, you will regret your purchase and might not understand why.
 
 #### Dynamic vs Condenser
 If you're loud or have a loud environment, you might benefit from picking a microphone with a greater dynamic range- a dynamic microphone.
