@@ -1,4 +1,4 @@
-Whether you're just starting out streaming or have been streaming for a while now, budgetary restrictions can feel really limiting and feel like might impact the quality of your stream negatively. In this README I'll discuss some budget gear and essential techniques for getting the best out of the equipment you already own.
+Whether you're just starting out streaming or have been streaming for a while now, budgetary restrictions can feel really limiting and feel like might impact the quality of your stream negatively. In this post I'll discuss some budget gear and essential techniques for getting the best out of the equipment you already own.
 
 I will split this post up in Audio & Video, and will split them up in techniques and gear each:
 - [Audio](#Audio)
