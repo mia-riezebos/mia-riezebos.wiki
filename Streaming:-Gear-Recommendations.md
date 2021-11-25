@@ -57,7 +57,7 @@ XLR Microphones:
 - $199.00   | [Rode NT1-A](https://amzn.to/3tuv78B)
     A proper studio-grade condenser microphone, technically meant for intimate vocals or instruments, but very good for streamers with softer voices or streamers who are just looking for a brighter sound on their voice.
     best in an acoustically treated room.
-- $500.00   | [Shure SM7B](https://amzn.to/3o0RTDW)
+- $399.00   | [Shure SM7B](https://amzn.to/3o0RTDW)
     THE go-to podcast/stream mic, a really high quality dynamic cardioid microphone, you will definitely love this mic if you have a deep or "creamy" voice.
 
 All of these mics will sound well with most voices, just look up some reference videos on YouTube for the sound you wish to achieve.
