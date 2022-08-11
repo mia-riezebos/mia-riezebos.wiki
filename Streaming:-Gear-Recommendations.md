@@ -94,6 +94,7 @@ If you must have a mechanical keyboard (i totally understand), you might look in
 
 # Music
 You might be looking for some background music for you stream! I can't recommend Harris Heller's [StreamBeats](https://www.youtube.com/c/StreamBeatsbyHarrisHeller) enough!
+
 If you found this write-up helpful, please consider using my music for your background music as well!
 - [YouTube](https://www.youtube.com/playlist?list=PLpiuAoPPBEf_GfakIh6PK9XwLy7SjmZxl)
 - [SoundCloud](https://soundcloud.com/patchstep/sets/patchstep)
