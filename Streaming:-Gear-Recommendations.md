@@ -68,6 +68,9 @@ All of these mics will sound well with most voices, just look up some reference 
     Microphone arm - been using two of these for ages, good quality.
 
 ### Interface
+Audio interfaces are devices that manage audio input and output on your computer. If you wish to use XLR microphones, or record instruments, you will need an audio interface to capture the audio from these devices. Most interfaces have microphone inputs, and include microphone pre-amps. the quality of these pre-amps determine how much gain you can get out of your microphone, but bad ones can also produce a pretty high noise floor.
+As for outputs, they usually have either 1 or 2 6.35mm jack headphone outputs. If you're using headphones with a 3.5mm jack, you will need [an adapter](https://www.amazon.com/Adapter-6-35mm-Female-Headphone-Connector/dp/B084VGXK45).
+
 In my opinion, aesthetics aren't very important, but if you're building a nice stream set, I can imagine that you wouldn't want something like a [Behringer UMC22](https://www.behringer.com/product.html?modelCode=P0AUX) on your desk.
 
 One of the nicest looking interfaces, I think, is Arturia's [MiniFuse 1](https://www.arturia.com/products/audio/minifuse/minifuse1), which even has a *white* variant, which you rarely see in audio gear. At $99,00 this is also a relatively cheap option. A really attractive option for live streamers that are upgrading from a USB microphone to an XLR microphone.
