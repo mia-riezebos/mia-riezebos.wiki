@@ -23,7 +23,7 @@ If you're struggling with blocking out keyboard or mouse noise, it might be wort
 You can also try finding out the pickup pattern of your microphone, most microphones have a "cardioid" pickup pattern, meaning they pick up the audio from one side of the microphone much better than the other side, orient the diaphragm in a manner that the noise is picked up the least.
 
 ### Controlling resonance
-Banging your fingers on your keyboard will send waves through the keyboard, through the desk, into your microphone. If your audio is suffering from a lot of droning or resonance, consider getting a microphone boom arm, with a shockmount. this essentially eliminates resonance and other vibrations in the desk.
+Banging your fingers on your keyboard will send waves through the keyboard, through the desk, into your microphone. If your audio is suffering from a lot of droning or resonance, consider getting a microphone boom arm, with a shockmount. this essentially eliminates resonance and other vibrations in the desk. Besides handling noise from the desk, you might be struggling with room resonance as well, try putting a shelf with some books on the wall behind or beside you, this will act as a diffuser, which helps eliminate room reverb.
 
 ## Gear
 
