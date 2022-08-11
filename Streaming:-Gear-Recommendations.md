@@ -68,11 +68,15 @@ All of these mics will sound well with most voices, just look up some reference 
     Microphone arm - been using two of these for ages, good quality.
 
 ### Interface
-Don't get focusrite if you're on windows. That's pretty much it, honestly. 
-The GoXLR is pretty good, but you can get away with a behringer UMC22 or other budget brands. 
-A more premium Steinberg interface works too, but I'd say is a bit overkill.
-for the best experience, you might want to find an interface with their own (ASIO) drivers. 
-ASIO4All is very powerful software, but firmware built specifically for your hardware, is usually better.
+In my opinion, aesthetics aren't very important, but if you're building a nice stream set, I can imagine that you wouldn't want something like a [Behringer UMC22](https://www.behringer.com/product.html?modelCode=P0AUX) on your desk.
+
+One of the nicest looking interfaces, I think, is Arturia's [MiniFuse 1](https://www.arturia.com/products/audio/minifuse/minifuse1), which even has a *white* variant, which you rarely see in audio gear. At $99,00 this is also a relatively cheap option. A really attractive option for live streamers that are upgrading from a USB microphone to an XLR microphone.
+
+I'm personally a big fan of Solid State Logic's new [SSL2](https://www.solidstatelogic.com/music-and-audio-production/audio-interfaces) series. with the [SSL2+](https://www.solidstatelogic.com/products/ssl2-plus) you get two separate stereo output channels. This means that if you are using virtual mixing software like Voicemeeter, you could monitor your stream mix quickly using a physical button on the interface.
+
+The [Focusrite Scarlett](https://focusrite.com/en/scarlett) series remains one of the best selling interface series in the world right now. A lot of people (including me) have had some bad experiences with Focusrite's drivers on Windows. When it's working, the DSP mixer is a really nice way to do some low-latency direct monitoring of any input devices you have plugged into the interface. However, this feature isn't present on the cheapest [Solo](https://focusrite.com/en/audio-interface/scarlett/scarlett-solo) and [2i2](https://focusrite.com/en/usb-audio-interface/scarlett/scarlett-2i2) variations.
+
+I've heard conflicting stories about the reliability of [MOTU](https://motu.com/en-us/products/audio-products/) interfaces, but I have no first-hand experiences with these devices, so I would read as many reviews as you can before purchasing any of these.
 
 ### Keyboard
 Please, please, please don't get clicky switches, they are so ridiculously loud. 
