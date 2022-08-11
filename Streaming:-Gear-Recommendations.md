@@ -1,12 +1,21 @@
 Whether you're just starting out streaming or have been streaming for a while now, budgetary restrictions can feel really limiting and feel like might impact the quality of your stream negatively. In this post I'll discuss some budget gear and essential techniques for getting the best out of the equipment you already own.
 
-I will split this post up in Audio & Video, and will split them up in techniques and gear each:
+I will split this post up in Categories and subcategories:
+- [About Me](#About-Me)
 - [Audio](#Audio)
   - [Techniques](#Techniques)
   - [Gear](#Gear)
-- [Video](Video)
+- [Video](#Video)
   - [Techniques](Techniques-1)
   - [Gear](Gear-1)
+- [Music](#Music)
+
+# About Me
+I'm Mia, a 22-year old Music Producer. I'm studying at the HKU in Utrecht, to ultimately become a Mixing Engineer & Software Engineer with my own Studio. 
+
+I'm really enthusiastic about Audio gear and live streaming and have dissected & analyzed the process into the smallest little bits I could. I've lost my interest in the actual act of livestreaming, but I'm still very passionate about the concept. I have spent a lot of time, learning about increasing the quality of my live stream, but I no longer wish to stream myself. This is why I started doing this write-up. I hope it helps some of you improve your stream quality!
+
+If you have any specific questions about your setup, hit me up on [Twitter](https://twitter.com/patchstep)
 
 # Audio
 Audio is arguably the most important part of your videos or streams, your video can be laggy and pixelated, but good audio will retain the viewers cause the interaction is mostly verbal.
