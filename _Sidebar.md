@@ -1,4 +1,6 @@
 - [Home](https://github.com/mia-cx/mia-cx/wiki)
+- [Blog](https://github.com/mia-cx/mia-cx/wiki/Blog)
+  - [Crunch Time](https://github.com/mia-cx/mia-cx/wiki/Blog:-Crunch-Time)
 - [Streaming](https://github.com/mia-cx/mia-cx/wiki/Streaming)
   - [Gear Recommendations](https://github.com/mia-cx/mia-cx/wiki/Streaming:-Gear-Recommendations)
 - Development
