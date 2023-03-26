@@ -62,7 +62,7 @@
 
 - [Chrome](https://www.google.com/chrome/)
 
-- #### [FireFox](https://www.mozilla.org/en-US/firefox/new/)
+- [FireFox](https://www.mozilla.org/en-US/firefox/new/)
 
 #### Editors
 
