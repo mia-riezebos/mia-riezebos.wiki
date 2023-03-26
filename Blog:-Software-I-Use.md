@@ -1,10 +1,6 @@
-# Software I use
-
-you can use [Ninite](https://ninite.com) to get a generalized installer on windows.
+*you can use [Ninite](https://ninite.com) to get a generalized installer on windows.*
 
 ## Global
-
----
 
 ### Windows
 
@@ -156,8 +152,6 @@ you can use [Ninite](https://ninite.com) to get a generalized installer on windo
 
 ## Creative
 
----
-
 ### Windows (Creative)
 
 #### (Mostly) Visual Software
@@ -215,8 +209,6 @@ you can use [Ninite](https://ninite.com) to get a generalized installer on windo
 ---
 
 ## Leisure
-
----
 
 ### Windows (Leisure)
 
