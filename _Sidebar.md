@@ -1,7 +1,7 @@
-- [Home](https://github.com/mia-cx/mia-cx/wiki)
-- [Blog](https://github.com/mia-cx/mia-cx/wiki/Blog)
-  - [Crunch Time](https://github.com/mia-cx/mia-cx/wiki/Blog:-Crunch-Time)
-  - [Software I use](https://github.com/mia-cx/mia-cx/wiki/Blog:-Software-I-Use)
-- [Streaming](https://github.com/mia-cx/mia-cx/wiki/Streaming)
-  - [Gear Recommendations](https://github.com/mia-cx/mia-cx/wiki/Streaming:-Gear-Recommendations)
+- [Home](https://github.com/mia-riezebos/mia-cx/wiki)
+- [Blog](https://github.com/mia-riezebos/mia-cx/wiki/Blog)
+  - [Crunch Time](https://github.com/mia-riezebos/mia-cx/wiki/Blog:-Crunch-Time)
+  - [Software I use](https://github.com/mia-riezebos/mia-cx/wiki/Blog:-Software-I-Use)
+- [Streaming](https://github.com/mia-riezebos/mia-cx/wiki/Streaming)
+  - [Gear Recommendations](https://github.com/mia-riezebos/mia-cx/wiki/Streaming:-Gear-Recommendations)
 - Development
