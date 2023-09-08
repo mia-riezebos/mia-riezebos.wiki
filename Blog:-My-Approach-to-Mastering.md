@@ -5,9 +5,16 @@ I usually take a minimal approach to mastering. In this post I go into detail on
 ## Table of Contents
 
 - [Referencing](#referencing)
+	- [Analysis](#analysis)
+	- [Benefits](#benefits)
 - [Spectral Consistency](#spectral-consistency)
+	- [Slope & Tilt](#slope--tilt)
 - [Stereo Imaging](#stereo-imaging)
+	- [Low-end](#low-end)
+	- [Balance](#balance)
 - [Dynamics](#dynamics)
+	- [Temporal Dynamics](#temporal-dynamics)
+	- [Multiband Compression](#multiband-compression)
 - [Loudness](#loudness)
 
 ## Referencing
