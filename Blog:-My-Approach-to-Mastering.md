@@ -107,8 +107,7 @@ Coming Soon
 - [Fabfilter - YouTube](https://www.youtube.com/@fabfilter)
 	- [Mastering with Fabfilter - YouTube](https://www.youtube.com/watch?v=ESVRCT28d5o&list=PLpiuAoPPBEf-OViaOWD0NA6o_V4G8Wueo&index=1)
 	- [Beginner's Guide to Compression - YouTube](https://www.youtube.com/watch?v=BIVfpsoPnOo&list=PLpiuAoPPBEf9AstS9I8gavDY4f3weNu7K&index=1)
-
-	  specifically Part 3 goes into some detail on Mastering Compression.
+	> specifically Part 3 goes into some detail on Mastering Compression.
 	- [Limiting with Pro-L 2 - YouTube](https://youtu.be/oMJeWXtJODc)
 	- [Mid/Side Demystified - YouTube](https://youtu.be/NilfCElGJ2c)
 	- [Stereo & Mono Compatibility - YouTube](https://www.youtube.com/watch?v=spaqBr-cCFw&list=PLpiuAoPPBEf-XJR0A-wf43QN8tju25Xdv&index=1)
