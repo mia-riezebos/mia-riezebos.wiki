@@ -16,6 +16,8 @@ I usually take a minimal approach to mastering. In this post I go into detail on
 	- [Temporal Dynamics](#temporal-dynamics)
 	- [Multiband Compression](#multiband-compression)
 - [Loudness](#loudness)
+- [Other Resources](#other-resources)
+- [See Also](#see-also)
 
 ## Referencing
 
@@ -105,6 +107,7 @@ Coming Soon
 - [Fabfilter - YouTube](https://www.youtube.com/@fabfilter)
 	- [Mastering with Fabfilter - YouTube](https://www.youtube.com/watch?v=ESVRCT28d5o&list=PLpiuAoPPBEf-OViaOWD0NA6o_V4G8Wueo&index=1)
 	- [Beginner's Guide to Compression - YouTube](https://www.youtube.com/watch?v=BIVfpsoPnOo&list=PLpiuAoPPBEf9AstS9I8gavDY4f3weNu7K&index=1)
+
 	  specifically Part 3 goes into some detail on Mastering Compression.
 	- [Limiting with Pro-L 2 - YouTube](https://youtu.be/oMJeWXtJODc)
 	- [Mid/Side Demystified - YouTube](https://youtu.be/NilfCElGJ2c)
