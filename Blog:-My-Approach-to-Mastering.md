@@ -93,4 +93,31 @@ I don't usually spend too much time on multiband compression when mastering. I t
 
 ## Loudness
 
-Coming Soon
+Coming Soon 
+
+## Other Resources
+
+- [Dan Worrall - YouTube](https://www.youtube.com/@DanWorrall)
+	- [WTF is Dither? - YouTube](https://youtu.be/2iDrbgfPjPY)
+	- [Mixing with Your Eyes - YouTube](https://youtu.be/iZrWMv02tlA)
+	- [Extra Notes on Viewing Aliasing & (Non-)Linear - YouTube](https://youtu.be/rw-7fkEDmDw)
+- [White Sea Studio - YouTube](https://www.youtube.com/@Whiteseastudio)
+- [Fabfilter - YouTube](https://www.youtube.com/@fabfilter)
+	- [Mastering with Fabfilter - YouTube](https://www.youtube.com/watch?v=ESVRCT28d5o&list=PLpiuAoPPBEf-OViaOWD0NA6o_V4G8Wueo&index=1)
+	- [Beginner's Guide to Compression - YouTube](https://www.youtube.com/watch?v=BIVfpsoPnOo&list=PLpiuAoPPBEf9AstS9I8gavDY4f3weNu7K&index=1)
+	  specifically Part 3 goes into some detail on Mastering Compression.
+	- [Limiting with Pro-L 2 - YouTube](https://youtu.be/oMJeWXtJODc)
+	- [Mid/Side Demystified - YouTube](https://youtu.be/NilfCElGJ2c)
+	- [Stereo & Mono Compatibility - YouTube](https://www.youtube.com/watch?v=spaqBr-cCFw&list=PLpiuAoPPBEf-XJR0A-wf43QN8tju25Xdv&index=1)
+	- [Aliasing, Samplerates & Oversampling - YouTube](https://youtu.be/-jCwIsT0X8M)
+
+## See Also
+
+- [Mastering (audio) - Wikipedia](https://en.wikipedia.org/wiki/Mastering_(audio))
+- [Fabfilter - YouTube](https://www.youtube.com/@fabfilter)
+	- [Bus Processing (Glue Compression)](https://youtu.be/P_gnekvbMt8)
+	- [Beginner's Guide to EQ](https://www.youtube.com/watch?v=_fDg_pgit5c&list=PLpiuAoPPBEf8-BHRRpo-fkXg9itFn5is5&index=1)
+- [Learn - Fabfilter](https://www.fabfilter.com/learn)
+	- [Compression - Fabfilter](https://www.fabfilter.com/learn/compression)
+	- [Equalization - Fabfilter](https://www.fabfilter.com/learn/equalization)
+	- [Mixing - Fabfilter](https://www.fabfilter.com/learn/mixing)
