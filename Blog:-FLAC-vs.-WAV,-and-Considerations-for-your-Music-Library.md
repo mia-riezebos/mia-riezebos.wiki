@@ -9,7 +9,7 @@ Don't take my word for it.
 - Open up both the WAV and FLAC files in any multi-channel audio editor (Audacity, LMMS, Ardour).
 - Reverse the polarity of either audio track
 
-When you hit play in your audio editor, you will notice that there's no sound. Both audio files have decoded to the exact same PCM data, and when one's polarity is flipped, and then added to the other, the resulting output is completely nulled.
+When you hit play in your audio editor, you will notice that there's no sound. Both audio files have decoded to the exact same PCM data. When one's polarity is flipped, then summed with the other, the resulting output is nothing- null.
 
 ## Perception & Quality
 
