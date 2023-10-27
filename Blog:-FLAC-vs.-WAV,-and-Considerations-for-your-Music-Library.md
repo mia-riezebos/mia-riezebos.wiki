@@ -5,8 +5,8 @@ FLAC is a lossless (PCM-encoded) compressed audio format. This means that, apart
 Don't take my word for it.
 
 - Get a WAV file
-- Compress the WAV file to FLAC (you can do this with `ffmpeg`, Audacity, or any online converter)
-- Open up both the WAV and FLAC files in any multi-channel audio editor (Audacity, LMMS, Ardour).
+- Compress the WAV file to FLAC (you can do this with [`ffmpeg`](https://www.ffmpeg.org/), [Audacity](https://www.audacityteam.org/), or [any online converter](https://www.google.com/search?client=firefox-b-d&q=FLAC+converter))
+- Open up both the WAV and FLAC files in any multi-channel audio editor ([Audacity](https://www.audacityteam.org/), [LMMS](https://lmms.io/), [Ardour](https://ardour.org/)).
 - Reverse the polarity of either audio track
 
 When you hit play in your audio editor, you will notice that there's no sound. Both audio files have decoded to the exact same PCM data. When one's polarity is flipped, then summed with the other, the resulting output is nothing- null.
@@ -49,4 +49,4 @@ When you get to a point where you *really* want that quality upgrade, I recommen
 - The amount of people who can tell 44.1 kHz from higher sample rates or 16 bit from higher bit depths is singular. Using any qualities above these for media consumption is a waste of storage space.
 - FLAC has a lot of additional metadata capabilities that WAV does not, which is helpful when managing a music library.
 - If you're managing or starting a music library, you can likely tell a difference between MP3-320 so you will have to decide for yourself whether you need the additional compression or not.
-- For easy access of your media library look into getting a NAS (local) or running software like Nextcloud, Jellyfin or Plex (public) on a server.
+- For easy access of your media library look into getting a NAS (local) or running software like [Nextcloud](https://nextcloud.com/), [Jellyfin](https://jellyfin.org/) or [Plex](https://www.plex.tv/) (public) on a server.
