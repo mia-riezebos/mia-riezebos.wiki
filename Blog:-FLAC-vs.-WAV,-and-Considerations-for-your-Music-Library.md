@@ -1,10 +1,12 @@
 # FLAC vs WAV, and what to consider when managing a Music library
 
-FLAC is a lossless (PCM-encoded) compressed audio format. This means that, apart from not supporting floating point bit depth, there is no difference in audio quality between FLAC and WAV. When provided with the same specifications, a track in both formats will sound exactly the same.
+FLAC is an audio format with lossless file compression (not-to-be-confused with [Dynamic Range Compression](https://en.wikipedia.org/wiki/Dynamic_range_compression)). This means that, apart from not supporting floating point bit depth, there is no difference in audio quality between FLAC and WAV. When provided with the same [sample sate](https://en.wikipedia.org/wiki/Sampling_(signal_processing)#Sampling_rate) and [bit depth](https://en.wikipedia.org/wiki/Audio_bit_depth), a FLAC file will decode to the exact same [PCM](https://en.wikipedia.org/wiki/Pulse-code_modulation) stream as a WAV file.
+
+FLAC can be compared to ZIP compression, data is stored in a way that takes up less disk space, without *losing* any information - [lossless](https://en.wikipedia.org/wiki/Lossless_compression).
 
 Don't take my word for it.
 
-- Get a WAV file
+- Get a WAV file ([Start.wav - Wikimedia](https://commons.wikimedia.org/wiki/File:Start.wav))
 - Compress the WAV file to FLAC (you can do this with [`ffmpeg`](https://www.ffmpeg.org/), [Audacity](https://www.audacityteam.org/), or [any online converter](https://www.google.com/search?client=firefox-b-d&q=FLAC+converter))
 - Open up both the WAV and FLAC files in any multi-channel audio editor ([Audacity](https://www.audacityteam.org/), [LMMS](https://lmms.io/), [Ardour](https://ardour.org/)).
 - Reverse the polarity of either audio track
@@ -50,3 +52,5 @@ When you get to a point where you *really* want that quality upgrade, I recommen
 - FLAC has a lot of additional metadata capabilities that WAV does not, which is helpful when managing a music library.
 - If you're managing or starting a music library, you can likely tell a difference between MP3-320 so you will have to decide for yourself whether you need the additional compression or not.
 - For easy access of your media library look into getting a NAS (local) or running software like [Nextcloud](https://nextcloud.com/), [Jellyfin](https://jellyfin.org/) or [Plex](https://www.plex.tv/) (public) on a server.
+
+You can also find this write-up as a [blog post on my GitHub Wiki](https://github.com/mia-riezebos/mia-riezebos/wiki/Blog:-FLAC-vs.-WAV,-and-Considerations-for-your-Music-Library), where I might update information, and add sources at a later date.
