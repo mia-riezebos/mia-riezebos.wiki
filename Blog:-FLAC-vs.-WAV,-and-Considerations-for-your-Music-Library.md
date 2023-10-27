@@ -3,10 +3,12 @@
 FLAC is a lossless (PCM-encoded) compressed audio format. This means that, apart from not supporting floating point bit depth, there is no difference in audio quality between FLAC and WAV. When provided with the same specifications, a track in both formats will sound exactly the same.
 
 Don't take my word for it.
+
 - Get a WAV file
 - Compress the WAV file to FLAC (you can do this with `ffmpeg`, Audacity, or any online converter)
 - Open up both the WAV and FLAC files in any multi-channel audio editor (Audacity, LMMS, Ardour).
 - Reverse the polarity of either audio track
+
 When you hit play in your audio editor, you will notice that there's no sound. Both audio files have decoded to the exact same PCM data, and when one's polarity is flipped, and then added to the other, the resulting output is completely nulled.
 
 ## Perception & Quality
