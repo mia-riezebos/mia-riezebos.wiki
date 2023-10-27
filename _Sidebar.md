@@ -1,5 +1,5 @@
 - [Home](/mia-riezebos/mia-riezebos/wiki)
-- [Blog](/mia-riezebos/mia-riezebos/wiki/Blog)
+- Blog
   - [Crunch Time](/mia-riezebos/mia-riezebos/wiki/Blog:-Crunch-Time)
   - [Software I use](/mia-riezebos/mia-riezebos/wiki/Blog:-Software-I-Use)
   - [My Approach to Mastering](/mia-riezebos/mia-riezebos/wiki/Blog:-My-Approach-to-Mastering)
