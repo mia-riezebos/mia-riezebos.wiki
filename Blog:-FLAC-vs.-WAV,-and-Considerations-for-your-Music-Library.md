@@ -42,7 +42,7 @@ I think if you are building a local (offline) music library, you are probably al
 
 If you're syncing your library to a phone with little storage, or don't have the budget for (a) bigger hard drive(s) in your computer, you are probably better off using MP3 for your music library. Phones are also unlikely to discernibly reproduce FLAC, due to Bluetooth compression, or impedance of the headphone amplifier.
 
-When you get to a point where you *really* want that quality upgrade, I recommend getting a NAS to access your media from any device on your network. Or if you want the ability of streaming your music outside your home, you could run a Nextcloud instance on your NAS, run a server with Jellyfin or Plex.
+When you get to a point where you *really* want that quality upgrade, I recommend getting a NAS to access your media from any device on your network. Or if you want the ability of streaming your music outside your home, you could run a [Nextcloud](https://nextcloud.com/) instance on your NAS, run a server with [Jellyfin](https://jellyfin.org/) or [Plex](https://www.plex.tv/).
 
 ## Conclusion
 - WAV and FLAC (with the exception of floating point bit depth) produce the exact same PCM-encoded audio and, given the same settings, are nullable.
