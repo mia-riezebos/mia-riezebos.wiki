@@ -1,1 +1,6 @@
-This is a lil personal wiki for stuff I enjoy doing/making :3
+Check out my Blog~!
+
+- 
+- 
+- 
+- 
