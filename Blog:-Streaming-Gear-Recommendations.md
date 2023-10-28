@@ -11,7 +11,7 @@ I will split this post up in Categories and subcategories:
 - [Music](#Music)
 
 # About Me
-I'm Mia, a 22-year old Music Producer. I'm studying at the HKU in Utrecht, to ultimately become a Mixing Engineer & Software Engineer with my own Studio. 
+I'm Mia, a 23-year old Music Producer. I'm studying at the HKU in Utrecht, to ultimately become a Mixing Engineer & Software Engineer with my own Studio. 
 
 I'm really enthusiastic about audio gear and live streaming and have dissected & analyzed the technical process into the smallest little bits I could. I've lost my interest in the actual act of livestreaming, but I'm still very passionate about the technical aspects. I have spent a lot of time (I started looking into live streaming in 2016), learning about increasing the quality of my live stream, but I no longer wish to stream myself. This is why I started doing this write-up. I hope it helps some of you improve your stream quality!
 
