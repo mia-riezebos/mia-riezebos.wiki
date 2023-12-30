@@ -29,7 +29,7 @@ Use cases for bit depth are even more obscure, and it rarely comes into play out
 ## The (irrelevant) downsides of FLAC
 
 FLAC is a compressed format, so it needs to be decompressed (decoded) before playback. Because of this decompression requirement, FLAC playback requires more compute power and memory to play than WAV does. 
-In the early days, MP3 was favourable, because even though it also required decoding, the files were much smaller, so required a lot less memory. Nowadays, this is largely irrelevant. Most - if not all - consumer-grade media playback devices are more than capable of performing FLAC decoding & playback in real-time, so the only major consideration to make between MP3 and FLAC, is Quality vs. Storage.
+In the early days, MP3 was favourable, because even though it also required decoding, the files were much smaller, so required a lot less storage and memory. Nowadays, this is largely irrelevant. Most - if not all - consumer-grade media playback devices are more than capable of performing FLAC decoding & playback in real-time, so the only major consideration to make between MP3 and FLAC, is Quality vs. Storage.
 
 ## So why FLAC?
 
