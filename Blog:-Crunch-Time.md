@@ -31,7 +31,7 @@ Since the client ended up being super busy over the holidays, the deadline was m
 
 I end up fixing most bugs and we launch early January.
 
-Now, there were a lot of different things that went wrong here: I misunderstood the deadline, and the scope of the project; I misunderestimated the scope of what I ended up making; but worst of all, I relied on crunch time.
+Now, there were a lot of different things that went wrong here: I misunderstood the deadline, and the scope of the project; I grossly underestimated the scope of what I ended up making; but worst of all, I relied on crunch time.
 
 Crunch time feels very productive, but it has big, unhealthy implications over time. Especially as a solo/freelance developer, without a team to distribute the workload.
 
