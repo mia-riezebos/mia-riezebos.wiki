@@ -21,7 +21,7 @@ I usually take a minimal approach to mastering. In this post I go into detail on
 
 ## Referencing
 
-First I'd like to address referencing. Learning how to Mix & Master is done through practise, but just as much through study & analysis. 
+First I'd like to address referencing. Learning how to Mix & Master is done through practice, but just as much through study & analysis. 
 This analysis doesn't have to be difficult or boring. You can casually (mentally) analyze songs you're listening to while you're traveling for example. Take note of the things that stand out to you when you listen to your favourite music. Try to think about why certain tracks inspire you.
 
 ### Analysis 
